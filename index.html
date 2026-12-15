@@ -35,6 +35,10 @@ body{
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--ai);outline-offset:2px}
 
+.lab-home{display:flex;width:max-content;max-width:100%;align-items:center;gap:.45em;margin:0 0 10px;font-size:12.5px;line-height:1.6;letter-spacing:.02em;color:var(--ink-soft);text-decoration:none;transition:color .12s}
+.lab-home:hover{color:var(--ai);text-decoration:underline;text-underline-offset:3px}
+.lab-home:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+
 /* header */
 header{padding:22px 0 14px;border-bottom:1px solid var(--rule)}
 h1{margin:0;font-size:19px;font-weight:700;letter-spacing:.02em}
@@ -167,6 +171,7 @@ footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--rule);font-si
 <div class="wrap">
 
 <header>
+  <a class="lab-home" href="https://altxxxtla-lab.github.io/">← 学習アプリ一覧</a>
   <h1>工担 二デジ道場</h1>
   <p class="sub">工事担任者 第二級デジタル通信／CBT通年実施・3科目 各60点以上で合格</p>
 </header>
